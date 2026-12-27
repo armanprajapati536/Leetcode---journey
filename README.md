@@ -7,6 +7,7 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0739-daily-temperatures](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0739-daily-temperatures) |
 ## Math
 |  |
 | ------- |
@@ -15,4 +16,9 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0739-daily-temperatures](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
