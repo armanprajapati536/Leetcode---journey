@@ -1,29 +1,21 @@
 class StockSpanner {
 public:
-    vector<int> arr;
-    StockSpanner() {
-        arr={};
+    stack<pair<int,int>> st;
 
-        
+    StockSpanner() {
+
     }
-    
+
     int next(int price) {
-        arr.push_back(price);
-        int cnt=0;
-        for(int i = arr.size()-1;i>=0;i--){
-            if(arr[i]<=price){
-                cnt++;
-            }else{
-                break;
-            }
+        int span = 1;
+
+        while(!st.empty() && st.top().first <= price) {
+            span=span+ st.top().second ;
+            st.pop();
         }
-        return cnt;
-        
+
+        st.push({price, span});
+
+        return span;
     }
 };
-
-/**
- * Your StockSpanner object will be instantiated and called as such:
- * StockSpanner* obj = new StockSpanner();
- * int param_1 = obj->next(price);
- */
