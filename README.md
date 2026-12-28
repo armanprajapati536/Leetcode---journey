@@ -52,4 +52,12 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0456-132-pattern) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
