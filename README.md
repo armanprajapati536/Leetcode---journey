@@ -7,6 +7,7 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0456-132-pattern](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0739-daily-temperatures) |
@@ -18,6 +19,7 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0456-132-pattern](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0739-daily-temperatures) |
@@ -25,6 +27,7 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 ## Monotonic Stack
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0739-daily-temperatures) |
@@ -41,4 +44,12 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0901-online-stock-span) |
+## Binary Search
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0456-132-pattern) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
