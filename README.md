@@ -35,6 +35,7 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 ## Hash Table
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
@@ -64,4 +65,9 @@ A structured collection of my daily LeetCode solutions in C++, focused on master
 | [0151-reverse-words-in-a-string](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0345-reverse-vowels-of-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0424-longest-repeating-character-replacement) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/armanprajapati536/Leetcode---journey/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
